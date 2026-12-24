@@ -1,0 +1,6 @@
+# Python dependencies used by the notebook and Python examples.
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
