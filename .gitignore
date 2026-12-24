@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and generated outputs
+*.csv
+*.txt
+*.pkl
+*.pickle
+*.joblib
+*.png
+*.pdf
+
+# Local configuration and editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
